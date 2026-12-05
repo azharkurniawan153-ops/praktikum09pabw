@@ -1,6 +1,17 @@
+
 # SiPustaka API (Tugas Praktikum Modul 11)
 
-Isi zip ini adalah **file kode yang ditimpa/ditambahkan ke project Laravel baru** (bukan seluruh project, karena folder `vendor` dibuat oleh Composer di komputer Anda). Strukturnya sama seperti contoh Blog Post di modul.
+Zip ini berisi **project Laravel lengkap** (tanpa folder `vendor` dan `node_modules`, keduanya dibuat ulang oleh Composer di komputer Anda). Cara menjalankan cepat:
+
+```
+composer install
+copy .env.example .env        (Mac/Linux: cp .env.example .env)
+php artisan key:generate
+php artisan migrate
+php artisan serve
+```
+
+Struktur kode yang ditulis untuk tugas ini (sama seperti contoh Blog Post di modul):
 
 ```
 app/Models/            Book.php, Loan.php
